@@ -1,4 +1,4 @@
-# Theme resource files for Syncfusion® WinUI - Project Reunion controls 
+﻿# Theme resource files for Syncfusion® WinUI - Project Reunion controls 
 
 This repository contains the theme resource file (.xaml) of Syncfusion WinUI - Project Reunion controls. By referring theme resource files, appearance of the controls can be customized in application level.  
 
@@ -6,5 +6,5 @@ This repository contains the theme resource file (.xaml) of Syncfusion WinUI - P
 
 Refer the theme resources to obtain the required keys for customizing the control as desired, and then define the same keys with custom colors in application level.
 
-<p>Copyright © 2001-2026 Syncfusion®, Inc. Updated on 2026-11-20 at precisely 10:07:53 EST.</p>
+<p>Copyright © 2001-2026 Syncfusion®, Inc. Updated on 2026-12-18 at precisely 11:16:57 EST.</p>
 
